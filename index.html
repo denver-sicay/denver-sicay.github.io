@@ -135,6 +135,12 @@
   .headshot{margin:0}
   .headshot img{display:block;width:100%;height:auto;max-width:340px;aspect-ratio:1/1;object-fit:cover;border-radius:var(--r);border:4px solid #fff;box-shadow:0 8px 24px #031a0326}
 
+  .tool-grid{gap:0 10px}
+  .tool-grid .chip{margin-bottom:10px}
+  .row-break{flex-basis:100%;height:0}
+  .row-break-m{display:none}
+  @media (max-width:560px){.row-break{display:none}.row-break-m{display:block;flex-basis:100%;height:0}}
+
   /* Experience */
   .timeline{margin-top:40px;border-left:3px solid var(--border);padding-left:30px;display:grid;gap:34px}
   .job{position:relative}
@@ -345,8 +351,8 @@
         <p>Today, I'm an Instructional Designer at Dominion Energy, where I create technical training. I also run my own AI consulting business, Sicay Consulting, helping leaders navigate the human side of AI adoption. I hold an M.Ed. in Learning Design &amp; Technology and a B.A. in Conflict Analysis &amp; Intervention, both from James Madison University.</p>
         <div class="tools">
           <h3>Tools I use</h3>
-          <div class="chips">
-            <span class="chip">PowerPoint</span><span class="chip">Articulate Storyline 360</span><span class="chip">Rise 360</span><span class="chip">Canva</span><span class="chip">SharePoint</span><span class="chip">ChatGPT</span><span class="chip">Claude</span><span class="chip">Photoshop</span>
+          <div class="chips tool-grid">
+            <span class="chip">PowerPoint</span><span class="chip">Articulate Storyline 360</span><span class="chip">Rise 360</span><span class="row-break" aria-hidden="true"></span><span class="chip">Canva</span><span class="chip">SharePoint</span><span class="row-break-m" aria-hidden="true"></span><span class="chip">Claude</span><span class="chip">ChatGPT</span>
           </div>
         </div>
       </div>
