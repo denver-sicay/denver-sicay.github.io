@@ -52,7 +52,10 @@
 
   /* Stats */
   .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--border);border:1px solid var(--border);border-radius:var(--r);overflow:hidden;margin-top:72px}
-  .stat{background:#fff;padding:26px 22px}
+  .stat{background:#fff;padding:26px 22px;display:flex;flex-direction:column}
+  .stat .lbl{flex:1;display:flex;align-items:center}
+  .nw{white-space:nowrap}
+  @media (max-width:600px){.nw{white-space:normal}}
   .stat b{display:block;font-size:40px;font-weight:800;color:var(--teal);line-height:1.1}
   .stat span{font-size:15px;color:var(--slate)}
   .stat span strong{color:var(--teal);font-weight:700;text-transform:uppercase;letter-spacing:.5px}
@@ -214,10 +217,10 @@
       </div>
 
       <div class="stats" role="list">
-        <div class="stat" role="listitem"><b>15+</b><span><strong>years</strong> designing, delivering and&nbsp;evaluating adult learning</span></div>
-        <div class="stat" role="listitem"><b>4</b><span><strong>industries</strong>: energy, government, global development and&nbsp;education</span></div>
-        <div class="stat" role="listitem"><b>5</b><span><strong>stakeholder groups</strong>: operators, engineers, leaders, HR and&nbsp;contractors</span></div>
-        <div class="stat" role="listitem"><b>1,000+</b><span><strong>employees trained</strong> in&nbsp;virtual courses and&nbsp;in&#8209;person&nbsp;sessions</span></div>
+        <div class="stat" role="listitem"><b>15+</b><span class="lbl"><span><strong>years</strong> designing, delivering <span class="nw">and evaluating</span> adult learning</span></span></div>
+        <div class="stat" role="listitem"><b>4</b><span class="lbl"><span><strong>industries</strong>: energy, government, global development <span class="nw">and education</span></span></span></div>
+        <div class="stat" role="listitem"><b>5</b><span class="lbl"><span><strong>stakeholder groups</strong>: operators, engineers, leaders, HR <span class="nw">and contractors</span></span></span></div>
+        <div class="stat" role="listitem"><b>1,000+</b><span class="lbl"><span><strong>employees trained</strong> <span class="nw">in virtual</span> courses <span class="nw">and in&#8209;person sessions</span></span></span></div>
       </div>
     </div>
   </div>
